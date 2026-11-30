@@ -1,0 +1,25 @@
+date,predicted_price_ngn,lower_95_ngn,upper_95_ngn,product,unit,currency,selected_model,aggregation
+2026-12-01,4086.0856057427577,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2027-01-01,4071.413352884163,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2027-02-01,4087.7447896687536,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2027-03-01,4106.574547177546,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2027-04-01,4105.59874870131,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2027-05-01,4099.593437455183,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2027-06-01,4095.688327122736,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2027-07-01,4104.515659206588,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2027-08-01,4096.542755930648,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2027-09-01,4095.771243035376,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2027-10-01,4094.631033582842,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2027-11-01,4094.349564735831,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2027-12-01,4091.3653553318773,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2028-01-01,4087.7375641135145,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2028-02-01,4094.4392337775253,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2028-03-01,4097.339706893606,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2028-04-01,4103.421158409068,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2028-05-01,4098.453708133374,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2028-06-01,4100.742489535772,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2028-07-01,4100.921615108302,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2028-08-01,4093.988685544445,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2028-09-01,4092.3730263241478,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2028-10-01,4091.500021362852,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets
+2028-11-01,4091.3277892472765,,,Rice,2.8 KG,NGN,Random Forest,Unweighted median across available markets

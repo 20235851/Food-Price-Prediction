@@ -1,0 +1,189 @@
+File: NGA_RTFP_mkt_2007_2026-11-17.csv
+Rows: 17,686
+Columns: 137
+
+COLUMN NAMES:
+ISO3
+country
+adm1_name
+adm2_name
+mkt_name
+lat
+lon
+geo_id
+price_date
+year
+month
+currency
+components
+start_dense_data
+last_survey_point
+data_coverage
+data_coverage_recent
+index_confidence_score
+spatially_interpolated
+beans
+eggs
+fish
+gari_fao
+groundnuts
+maize_fao
+maize_flour
+meat_beef
+meat_goat
+milk
+millet
+onions
+rice
+rice_fao
+sorghum_fao
+yam
+o_beans
+h_beans
+l_beans
+c_beans
+inflation_beans
+trust_beans
+o_eggs
+h_eggs
+l_eggs
+c_eggs
+inflation_eggs
+trust_eggs
+o_fish
+h_fish
+l_fish
+c_fish
+inflation_fish
+trust_fish
+o_gari_fao
+h_gari_fao
+l_gari_fao
+c_gari_fao
+inflation_gari_fao
+trust_gari_fao
+o_groundnuts
+h_groundnuts
+l_groundnuts
+c_groundnuts
+inflation_groundnuts
+trust_groundnuts
+o_maize_fao
+h_maize_fao
+l_maize_fao
+c_maize_fao
+inflation_maize_fao
+trust_maize_fao
+o_maize_flour
+h_maize_flour
+l_maize_flour
+c_maize_flour
+inflation_maize_flour
+trust_maize_flour
+o_meat_beef
+h_meat_beef
+l_meat_beef
+c_meat_beef
+inflation_meat_beef
+trust_meat_beef
+o_meat_goat
+h_meat_goat
+l_meat_goat
+c_meat_goat
+inflation_meat_goat
+trust_meat_goat
+o_milk
+h_milk
+l_milk
+c_milk
+inflation_milk
+trust_milk
+o_millet
+h_millet
+l_millet
+c_millet
+inflation_millet
+trust_millet
+o_onions
+h_onions
+l_onions
+c_onions
+inflation_onions
+trust_onions
+o_rice
+h_rice
+l_rice
+c_rice
+inflation_rice
+trust_rice
+o_rice_fao
+h_rice_fao
+l_rice_fao
+c_rice_fao
+inflation_rice_fao
+trust_rice_fao
+o_sorghum_fao
+h_sorghum_fao
+l_sorghum_fao
+c_sorghum_fao
+inflation_sorghum_fao
+trust_sorghum_fao
+o_yam
+h_yam
+l_yam
+c_yam
+inflation_yam
+trust_yam
+o_food_price_index
+h_food_price_index
+l_food_price_index
+c_food_price_index
+inflation_food_price_index
+trust_food_price_index
+
+DATE CANDIDATES:
+['price_date']
+price_date: valid=17,686; min=2007-01-01 00:00:00; max=2026-11-01 00:00:00
+
+MISSING VALUES (top 30):
+sorghum_fao                   16529
+rice_fao                      15975
+gari_fao                      15863
+maize_fao                     15800
+meat_goat                     15467
+maize_flour                   15465
+meat_beef                     15459
+eggs                          15454
+milk                          15443
+fish                          15441
+beans                         15423
+onions                        15416
+groundnuts                    15413
+rice                          14980
+yam                           14334
+millet                        13901
+inflation_food_price_index      888
+inflation_onions                888
+inflation_groundnuts            888
+inflation_fish                  888
+inflation_maize_fao             888
+inflation_gari_fao              888
+inflation_eggs                  888
+inflation_yam                   888
+inflation_sorghum_fao           888
+inflation_beans                 888
+inflation_rice                  888
+inflation_rice_fao              888
+inflation_millet                888
+inflation_milk                  888
+
+NUMERIC COLUMNS (possible price fields; inspect units/metadata before modelling):
+lat, lon, year, month, data_coverage, data_coverage_recent, index_confidence_score, spatially_interpolated, beans, eggs, fish, gari_fao, groundnuts, maize_fao, maize_flour, meat_beef, meat_goat, milk, millet, onions, rice, rice_fao, sorghum_fao, yam, o_beans, h_beans, l_beans, c_beans, inflation_beans, trust_beans, o_eggs, h_eggs, l_eggs, c_eggs, inflation_eggs, trust_eggs, o_fish, h_fish, l_fish, c_fish, inflation_fish, trust_fish, o_gari_fao, h_gari_fao, l_gari_fao, c_gari_fao, inflation_gari_fao, trust_gari_fao, o_groundnuts, h_groundnuts, l_groundnuts, c_groundnuts, inflation_groundnuts, trust_groundnuts, o_maize_fao, h_maize_fao, l_maize_fao, c_maize_fao, inflation_maize_fao, trust_maize_fao, o_maize_flour, h_maize_flour, l_maize_flour, c_maize_flour, inflation_maize_flour, trust_maize_flour, o_meat_beef, h_meat_beef, l_meat_beef, c_meat_beef, inflation_meat_beef, trust_meat_beef, o_meat_goat, h_meat_goat, l_meat_goat, c_meat_goat, inflation_meat_goat, trust_meat_goat, o_milk, h_milk, l_milk, c_milk, inflation_milk, trust_milk, o_millet, h_millet, l_millet, c_millet, inflation_millet, trust_millet, o_onions, h_onions, l_onions, c_onions, inflation_onions, trust_onions, o_rice, h_rice, l_rice, c_rice, inflation_rice, trust_rice, o_rice_fao, h_rice_fao, l_rice_fao, c_rice_fao, inflation_rice_fao, trust_rice_fao, o_sorghum_fao, h_sorghum_fao, l_sorghum_fao, c_sorghum_fao, inflation_sorghum_fao, trust_sorghum_fao, o_yam, h_yam, l_yam, c_yam, inflation_yam, trust_yam, o_food_price_index, h_food_price_index, l_food_price_index, c_food_price_index, inflation_food_price_index, trust_food_price_index
+
+SAMPLE ROWS:
+ISO3 country adm1_name  adm2_name mkt_name  lat  lon               geo_id price_date  year  month currency                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          components start_dense_data last_survey_point  data_coverage  data_coverage_recent  index_confidence_score  spatially_interpolated  beans  eggs  fish  gari_fao  groundnuts  maize_fao  maize_flour  meat_beef  meat_goat  milk  millet  onions  rice  rice_fao  sorghum_fao  yam  o_beans  h_beans  l_beans  c_beans  inflation_beans  trust_beans  o_eggs  h_eggs  l_eggs  c_eggs  inflation_eggs  trust_eggs  o_fish  h_fish  l_fish  c_fish  inflation_fish  trust_fish  o_gari_fao  h_gari_fao  l_gari_fao  c_gari_fao  inflation_gari_fao  trust_gari_fao  o_groundnuts  h_groundnuts  l_groundnuts  c_groundnuts  inflation_groundnuts  trust_groundnuts  o_maize_fao  h_maize_fao  l_maize_fao  c_maize_fao  inflation_maize_fao  trust_maize_fao  o_maize_flour  h_maize_flour  l_maize_flour  c_maize_flour  inflation_maize_flour  trust_maize_flour  o_meat_beef  h_meat_beef  l_meat_beef  c_meat_beef  inflation_meat_beef  trust_meat_beef  o_meat_goat  h_meat_goat  l_meat_goat  c_meat_goat  inflation_meat_goat  trust_meat_goat  o_milk  h_milk  l_milk  c_milk  inflation_milk  trust_milk  o_millet  h_millet  l_millet  c_millet  inflation_millet  trust_millet  o_onions  h_onions  l_onions  c_onions  inflation_onions  trust_onions  o_rice  h_rice  l_rice  c_rice  inflation_rice  trust_rice  o_rice_fao  h_rice_fao  l_rice_fao  c_rice_fao  inflation_rice_fao  trust_rice_fao  o_sorghum_fao  h_sorghum_fao  l_sorghum_fao  c_sorghum_fao  inflation_sorghum_fao  trust_sorghum_fao  o_yam  h_yam  l_yam  c_yam  inflation_yam  trust_yam  o_food_price_index  h_food_price_index  l_food_price_index  c_food_price_index  inflation_food_price_index  trust_food_price_index
+ NGA Nigeria      Abia Oboma Ngwa      Aba 5.15 7.36 gid_5150000073600000 2007-01-01  2007      1      NGN beans (2.5 KG, Index Weight = 0.4), eggs (30 pcs, Index Weight = 0.33), fish (1 KG, Index Weight = 1), fuel_petrol_gasoline (1 L, Index Weight = 0), gari_fao (1 Kg, Index Weight = 1), groundnuts (2.2 KG, Index Weight = 0.45), maize_fao (1 Kg, Index Weight = 1), maize_flour (2.1 KG, Index Weight = 0.48), meat_beef (1 KG, Index Weight = 1), meat_goat (1 KG, Index Weight = 1), milk (400 G, Index Weight = 2.5), millet (2.6 KG, Index Weight = 0.38), onions (0.5 KG, Index Weight = 2), rice (2.8 KG, Index Weight = 0.18), rice_fao (1 Kg, Index Weight = 0.5), sorghum_fao (1 Kg, Index Weight = 1), yam (2.5 KG, Index Weight = 0.4)         Jan 2007          Nov 2026          15.27                 28.37                    0.97                       0    NaN   NaN   NaN       NaN         NaN        NaN          NaN        NaN        NaN   NaN     NaN     NaN   NaN       NaN          NaN  NaN   128.73   137.62   122.86   129.09              NaN          7.9  434.68  447.55  426.23  436.00             NaN         9.3   42.62   47.92   39.17   43.57             NaN         8.8       42.34       44.43       41.27       42.86                 NaN             8.2        211.76        222.54        206.44        214.51                   NaN               9.0        75.59        78.99        73.79        76.45                  NaN              9.5          87.53          93.04          84.55          88.76                    NaN                8.4       566.28       582.95       556.16       568.48                  NaN              9.4       570.55       590.60       560.06       573.28                  NaN              9.4  492.02  510.61  482.93  496.82             NaN         9.4    112.83    119.10    109.63    114.38               NaN           8.9     63.72     68.12     61.00     64.57               NaN           8.7  284.77  300.90  276.36  288.58             NaN         8.8      130.75      138.31      126.63      132.49                 NaN             9.2          47.81          50.53          46.13          48.38                    NaN                8.9 197.75 211.16 189.89 200.57            NaN        8.9                0.36                0.37                0.35                0.36                         NaN                     9.4
+ NGA Nigeria      Abia Oboma Ngwa      Aba 5.15 7.36 gid_5150000073600000 2007-02-01  2007      2      NGN beans (2.5 KG, Index Weight = 0.4), eggs (30 pcs, Index Weight = 0.33), fish (1 KG, Index Weight = 1), fuel_petrol_gasoline (1 L, Index Weight = 0), gari_fao (1 Kg, Index Weight = 1), groundnuts (2.2 KG, Index Weight = 0.45), maize_fao (1 Kg, Index Weight = 1), maize_flour (2.1 KG, Index Weight = 0.48), meat_beef (1 KG, Index Weight = 1), meat_goat (1 KG, Index Weight = 1), milk (400 G, Index Weight = 2.5), millet (2.6 KG, Index Weight = 0.38), onions (0.5 KG, Index Weight = 2), rice (2.8 KG, Index Weight = 0.18), rice_fao (1 Kg, Index Weight = 0.5), sorghum_fao (1 Kg, Index Weight = 1), yam (2.5 KG, Index Weight = 0.4)         Jan 2007          Nov 2026          15.27                 28.37                    0.97                       0    NaN   NaN   NaN       NaN         NaN        NaN          NaN        NaN        NaN   NaN     NaN     NaN   NaN       NaN          NaN  NaN   130.60   138.00   123.20   135.77              NaN          7.9  438.21  448.91  427.52  440.38             NaN         9.3   44.52   48.99   40.05   44.14             NaN         8.8       43.38       44.98       41.78       43.24                 NaN             8.2        217.28        225.43        209.13        218.68                   NaN               9.0        77.26        79.89        74.63        77.07                  NaN              9.5          90.04          94.34          85.73          92.83                    NaN                8.4       571.76       585.21       558.32       575.25                  NaN              9.4       578.09       593.43       562.75       583.67                  NaN              9.4  501.62  515.59  487.65  500.97             NaN         9.4    115.93    120.73    111.13    117.96               NaN           8.9     65.42     69.03     61.81     62.97               NaN           8.7  292.49  304.93  280.06  286.01             NaN         8.8      134.23      140.15      128.32      131.68                 NaN             9.2          48.91          51.14          46.68          49.28                    NaN                8.9 203.39 214.17 192.60 201.53            NaN        8.9                0.36                0.37                0.36                0.37                         NaN                     9.4
+ NGA Nigeria      Abia Oboma Ngwa      Aba 5.15 7.36 gid_5150000073600000 2007-03-01  2007      3      NGN beans (2.5 KG, Index Weight = 0.4), eggs (30 pcs, Index Weight = 0.33), fish (1 KG, Index Weight = 1), fuel_petrol_gasoline (1 L, Index Weight = 0), gari_fao (1 Kg, Index Weight = 1), groundnuts (2.2 KG, Index Weight = 0.45), maize_fao (1 Kg, Index Weight = 1), maize_flour (2.1 KG, Index Weight = 0.48), meat_beef (1 KG, Index Weight = 1), meat_goat (1 KG, Index Weight = 1), milk (400 G, Index Weight = 2.5), millet (2.6 KG, Index Weight = 0.38), onions (0.5 KG, Index Weight = 2), rice (2.8 KG, Index Weight = 0.18), rice_fao (1 Kg, Index Weight = 0.5), sorghum_fao (1 Kg, Index Weight = 1), yam (2.5 KG, Index Weight = 0.4)         Jan 2007          Nov 2026          15.27                 28.37                    0.97                       0    NaN   NaN   NaN       NaN         NaN        NaN          NaN        NaN        NaN   NaN     NaN     NaN   NaN       NaN          NaN  NaN   138.15   146.00   130.31   131.07              NaN          7.9  443.23  452.49  433.96  443.71             NaN         9.3   45.11   49.43   40.79   45.47             NaN         8.8       43.69       45.18       40.29       40.29                 NaN             8.2        221.65        229.56        213.75        217.12                   NaN               9.0        77.89        80.55        75.23        75.57                  NaN              9.5          94.23          98.56          89.73          89.73                    NaN                8.4       578.55       591.49       565.61       572.71                  NaN              9.4       588.43       603.60       573.25       577.75                  NaN              9.4  505.78  518.23  493.33  514.08             NaN         9.4    119.96    124.47    112.67    112.67               NaN           8.9     64.27     67.66     60.87     64.67               NaN           8.7  288.93  300.15  277.71  281.76             NaN         8.8      133.27      139.15      127.39      129.79                 NaN             9.2          49.98          52.25          44.96          44.96                    NaN                8.9 204.45 216.36 194.74 216.36            NaN        8.9                0.37                0.38                0.36                0.37                         NaN                     9.4
+ NGA Nigeria      Abia Oboma Ngwa      Aba 5.15 7.36 gid_5150000073600000 2007-04-01  2007      4      NGN beans (2.5 KG, Index Weight = 0.4), eggs (30 pcs, Index Weight = 0.33), fish (1 KG, Index Weight = 1), fuel_petrol_gasoline (1 L, Index Weight = 0), gari_fao (1 Kg, Index Weight = 1), groundnuts (2.2 KG, Index Weight = 0.45), maize_fao (1 Kg, Index Weight = 1), maize_flour (2.1 KG, Index Weight = 0.48), meat_beef (1 KG, Index Weight = 1), meat_goat (1 KG, Index Weight = 1), milk (400 G, Index Weight = 2.5), millet (2.6 KG, Index Weight = 0.38), onions (0.5 KG, Index Weight = 2), rice (2.8 KG, Index Weight = 0.18), rice_fao (1 Kg, Index Weight = 0.5), sorghum_fao (1 Kg, Index Weight = 1), yam (2.5 KG, Index Weight = 0.4)         Jan 2007          Nov 2026          15.27                 28.37                    0.97                       0    NaN   NaN   NaN       NaN         NaN        NaN          NaN        NaN        NaN   NaN     NaN     NaN   NaN       NaN          NaN  NaN   131.77   142.68   124.15   142.68              NaN          7.9  446.64  454.75  438.52  443.09             NaN         9.3   46.46   50.74   42.18   45.45             NaN         8.8       39.58       45.07       37.94       45.07                 NaN             8.2        219.46        227.15        211.77        221.21                   NaN               9.0        75.97        78.59        73.36        76.79                  NaN              9.5          90.98          95.14          86.81          92.58                    NaN                8.4       576.16       588.49       563.83       584.19                  NaN              9.4       581.47       596.18       566.75       593.30                  NaN              9.4  519.45  531.27  507.64  514.76             NaN         9.4    112.93    118.52    108.11    118.52               NaN           8.9     65.34     68.66     61.00     61.00               NaN           8.7  284.14  294.67  273.60  292.25             NaN         8.8      131.20      135.25      127.15      131.57                 NaN             9.2          44.01          46.07          41.95          46.05                    NaN                8.9 218.79 229.30 203.21 203.21            NaN        8.9                0.37                0.38                0.36                0.37                         NaN                     9.4
+ NGA Nigeria      Abia Oboma Ngwa      Aba 5.15 7.36 gid_5150000073600000 2007-05-01  2007      5      NGN beans (2.5 KG, Index Weight = 0.4), eggs (30 pcs, Index Weight = 0.33), fish (1 KG, Index Weight = 1), fuel_petrol_gasoline (1 L, Index Weight = 0), gari_fao (1 Kg, Index Weight = 1), groundnuts (2.2 KG, Index Weight = 0.45), maize_fao (1 Kg, Index Weight = 1), maize_flour (2.1 KG, Index Weight = 0.48), meat_beef (1 KG, Index Weight = 1), meat_goat (1 KG, Index Weight = 1), milk (400 G, Index Weight = 2.5), millet (2.6 KG, Index Weight = 0.38), onions (0.5 KG, Index Weight = 2), rice (2.8 KG, Index Weight = 0.18), rice_fao (1 Kg, Index Weight = 0.5), sorghum_fao (1 Kg, Index Weight = 1), yam (2.5 KG, Index Weight = 0.4)         Jan 2007          Nov 2026          15.27                 28.37                    0.97                       0    NaN   NaN   NaN       NaN         NaN        NaN          NaN        NaN        NaN   NaN     NaN     NaN   NaN       NaN          NaN  NaN   145.60   154.41   137.34   154.41              NaN          7.9  444.70  452.06  437.35  438.69             NaN         9.3   46.44   50.60   42.28   43.12             NaN         8.8       47.14       49.71       44.57       46.41                 NaN             8.2        223.97        231.50        216.45        225.80                   NaN               9.0        77.73        80.39        75.07        78.66                  NaN              9.5          93.38          97.49          89.28          94.40                    NaN                8.4       586.93       599.08       574.54       574.54                  NaN              9.4       598.36       613.21       583.51       586.49                  NaN              9.4  518.73  529.47  505.76  505.76             NaN         9.4    120.98    126.06    115.90    124.23               NaN           8.9     62.68     65.83     58.52     58.52               NaN           8.7  296.69  307.46  285.91  296.86             NaN         8.8      133.11      136.93      129.28      131.82                 NaN             9.2          46.77          48.89          44.66          48.12                    NaN                8.9 206.65 217.04 194.85 194.85            NaN        8.9                0.38                0.38                0.37                0.37                         NaN                     9.4

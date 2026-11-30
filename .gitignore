@@ -1,0 +1,23 @@
+﻿# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
